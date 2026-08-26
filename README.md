@@ -1,1 +1,1 @@
-# ARIMARepository for Time series analysis of India's surface level CPI
+# ARIMA for Time series forecast of India's surface level CPI
